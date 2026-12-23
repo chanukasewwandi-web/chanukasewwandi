@@ -1,4 +1,5 @@
-# Hi, I'm chanukasewwandi! 👋
+
+# Hi, I'm Chanuka! 👋
 
 ### Aspiring Data Analyst | IT Undergraduate
 
@@ -6,35 +7,36 @@ Welcome to my GitHub profile!
 
 I'm an Information Technology undergraduate at the University of Sri Jayewardenepura, Sri Lanka.
 
-I'm passionate about Data Analytics and enjoy learning how to transform raw data into meaningful insights.
+I'm passionate about Data Analytics and enjoy transforming raw data into meaningful insights.
 
-### 💻 My Skills
+## 💻 Technical Skills
 
-- **Excel:** Data cleaning and analysis
-- **SQL:** Learning MySQL and database queries
-- **Data Analytics:** Understanding data and databases
+- Microsoft Excel
+- SQL (MySQL)
+- Data Cleaning
+- Data Analysis
 
-### 📚 Currently Learning
+## 📚 Currently Learning
 
 - SQL and MySQL
-- Data Analysis
-- Data Visualization
-- Practical Data Analytics Projects
+- Data Analytics
+- Power BI
+- Python for Data Analysis
 
-### 🎯 My Goals
+## 🎯 My Goals
 
-- Build practical data analysis projects.
+- Build real-world data analysis projects.
 - Improve my technical skills.
-- Develop a professional Data Analyst portfolio.
+- Develop my professional portfolio.
 - Find opportunities as a Junior Data Analyst.
 
-### 🌱 My Learning Journey
+## 🌱 My Learning Journey
 
 I'm continuously learning, practising, and improving my skills.
 
-### 📫 Connect With Me
+## 📫 Connect With Me
 
-- GitHub: https://github.com/chanukasewwandi
+- GitHub: [chanukasewwandi](https://github.com/chanukasewwandi)
 
 ---
 
